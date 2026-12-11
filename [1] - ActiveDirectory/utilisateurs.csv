@@ -1,0 +1,10 @@
+# utilisateurs.csv
+Prenom,Nom,Login,Departement,Titre,Manager
+Alice,Dupont,adupont,Direction,Directrice Generale,
+Bob,Martin,bmartin,Informatique,Responsable SI,adupont
+Claire,Bernard,cbernard,Informatique,Administratrice Systeme,bmartin
+David,Leroy,dleroy,Informatique,Developpeur,bmartin
+Emma,Moreau,emoreau,Commercial,Commerciale,adupont
+Fabien,Girard,fgirard,Commercial,Commercial,emoreau
+Grace,Roux,groux,RH,Responsable RH,adupont
+Hugo,Blanc,hblanc,RH,Charge RH,groux
